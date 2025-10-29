@@ -1,0 +1,220 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactus</title>
+    <!--apple-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        /* Navigation bar container */
+        nav {
+            background-color: gray;
+            /* dark background */
+            color: white;
+            display: flex;
+            /* use flexbox for layout */
+            justify-content: space-between;
+            /* space between logo, links, icons */
+            align-items: center;
+            /* vertically center everything */
+            padding: 10px 50px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Logo text */
+        .logo {
+            font-size: 22px;
+
+        }
+
+        body {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        /* Center menu links */
+        .menu {
+            display: flex;
+            gap: 30px;
+            /* space between links */
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: orange;
+            /* hover color */
+        }
+#contact{
+    text-align: center;
+    grid: area 9px; ;
+}
+.section-header{
+    font-size: 3rem;
+    letter-spacing: 0.5REM;
+    row-gap: calc(10px);
+}
+ .social-media-list {
+  position: relative;
+  font-size: 22px;
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1;
+}
+.social-media-list li a {
+  color: #fff;
+}
+
+.social-media-list li {
+  position: relative; 
+  display: inline-block;
+  height: 60px;
+  width: 60px;
+  margin: 10px 3px;
+  line-height: 60px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: rgb(27,27,27);
+  cursor: pointer; 
+  transition: all .2s ease-in-out;
+}
+
+.social-media-list li:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 0 0 0 1px #fff;
+  transition: all .2s ease-in-out;
+}
+
+.social-media-list li:hover {
+  background-color: #fff; 
+}
+
+.social-media-list li:hover:after {
+  opacity: 1;  
+  transform: scale(1.12);
+  transition-timing-function: cubic-bezier(0.37,0.74,0.15,1.65);
+}
+
+.social-media-list li:hover a {
+  color: #000;
+}    
+.contact-container {
+    margin-top: 60px;
+  
+  }   
+  br {
+  border-color: rgba(255,255,255,.6);
+}  
+    .contact-list {
+  list-style-type: none;
+  margin-left: -30px;
+  padding-right: 20px;
+}
+
+.list-item {
+  line-height: 4;
+  color: #aaa;
+}
+
+.contact-text {
+  font: 300 18px 'Lato', sans-serif;
+  letter-spacing: 1.9px;
+  color: #bbb;
+}
+.contact-text a {
+  color: #bbb;
+  text-decoration: none;
+  transition-duration: 0.2s;
+}
+
+.contact-text a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+.section-header:hover {
+  background-color: blue;
+  font-size: 50px;
+}
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <!-- Left: Logo -->
+        <div class="logo"><i class="fa fa-apple" style="font-size:48px;color:white"></i></div>
+
+        <!-- Center: Menu Links -->
+
+        <div class="menu">
+            <a href="index.html">HOME</a>
+            <a href="index2.html">PRODUCTS</a>
+            <a href="index3.html">ABOUT</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </nav>
+    <section id="contact">
+
+        <h1 class="section-header">CONTACT<br>
+        US</h1>
+
+        <div class="contact-wrapper">
+
+            
+
+            <!-- Left contact page -->
+
+            <div class="contact-container">
+
+                <ul class="contact-list">
+                    <li class="list-item"><i class="fa fa-map-marker fa-2x"><span class="contact-text place">ldh,punjab</span></i></li>
+
+                    <li class="list-item"><i class="fa fa-phone fa-2x"><span class="contact-text phone">7009858912</span></i></li>
+
+                    <li class="list-item"><i class="fa fa-envelope fa-2x"><span class="contact-text gmail"><a
+                                    href="mailto:#" title="Send me an email">gurmukhs9031@gmail.com</a></span></i></li>
+
+                </ul>
+
+                <br>
+                <ul class="social-media-list">
+                    <li><a href="#" target="_blank" class="contact-icon">
+                            <i class="fa fa-github" aria-hidden="true"></i></a>
+                    
+                    <li><a href="#" target="_blank" class="contact-icon">
+                            <i class="fa fa-twitter" aria-hidden="true"></i></a>
+                    </li>
+                    <li><a href="#" target="_blank" class="contact-icon">
+                            <i class="fa fa-instagram" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+                <hr>
+
+                <div class="copyright">&copy; APPLE</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+</body>
+
+</html>

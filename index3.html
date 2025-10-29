@@ -1,0 +1,151 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        /* Navigation bar container */
+        nav {
+            background-color:#666;
+            /* dark background */
+            color: white;
+            display: flex;
+            /* use flexbox for layout */
+            justify-content: space-between;
+            /* space between logo, links, icons */
+            align-items: center;
+            /* vertically center everything */
+            padding: 10px 50px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Logo text */
+        .logo {
+            font-size: 22px;
+
+        }
+
+        /* Center menu links */
+        .menu {
+            display: flex;
+            gap: 30px;
+            /* space between links */
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: orange;
+            /* hover color */
+        }
+        .container{
+            display: grid;
+            grid-template-columns: auto auto auto;
+        }
+
+#example1 {
+  border: 2px solid red;
+  padding: 10px;
+  border-bottom-right-radius: 25px;
+  border-top-left-radius: 25px;
+  text-align: center;
+}
+.glow {
+  font-size: 80px;
+  color: #fff;
+  text-align: center;
+  animation: glow 1s ease-in-out infinite alternate;
+  text-align: center;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+  }
+  
+  to {
+    text-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+  }
+}
+    </style>
+    <!--apple-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <nav>
+        <!-- Left: Logo -->
+        <div class="logo"><i class="fa fa-apple" style="font-size:48px;color:white"></i></div>
+
+        <!-- Center: Menu Links -->
+
+        <div class="menu">
+            <a href="index.html">HOME</a>
+            <a href="index2.html">PRODUCTS</a>
+            <a href="index3.html">ABOUT</a>
+            <a href="index4.html">CONTACT US</a>
+        </div>
+    </nav>
+    <h1 class="glow">AIRPODS</h1>
+    <p>
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.88/build/spline-viewer.js"></script>
+        <spline-viewer url="https://prod.spline.design/r5ieXp212oRjFi4h/scene.splinecode"></spline-viewer>
+    </p>
+    <div class="container">
+    <div>
+        <h1>
+            Special Sound Technologies
+        </h1>
+        <p>
+            <b> 1.Spatial Audio</b><br>
+            Makes sound feel like it’s coming from all around you, like a mini 3D cinema in your ears.
+        </p>
+        <P>
+            <b> 2.Active Noise Cancellation (Pro & Max)</b><br>
+            Reduces unwanted outside noise for peaceful listening.
+
+        </P>
+        <p>
+            <b> 3.Transparency Mode (Pro & Max)</b><br>
+            You hear music and outside sounds at the same time. Safe outdoors!
+        </p>
+    </div>
+    <div> 
+        <h1>Battery Performance </h1>
+       <p> 1.Lightweight, minimal design<br><br>
+2.Silicone tips on AirPods Pro for better seal<br><br>
+3.Sweat and water resistant (Pro & 3rd Gen)
+ </p>
+        </div>
+        <div>
+          <h1>  Why do people love AirPods?</h1><br>
+<br>
+<b> Because they:</b><br><br>
+<p> 
+1.look modern<br> <br>
+2.pair super fast<br><br>
+3.feel premium<br><br>
+4.work smoothly across Apple devices<br><br>
+5.offer excellent call clarity<br><br>
+6.They basically became a fashion + tech icon.</p>
+        </div>
+    </div>
+    <div id="example1">
+    <p>FUN FACTS ABOUT AIRPODS</p>
+    </div>
+    <pre style="text-align: center;">
+
+The original AirPods launched in 2016 and changed the whole wireless earbuds market.
+ Now nearly every brand follows their style
+    </pre>
+</body>
+
+</html>

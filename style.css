@@ -1,0 +1,113 @@
+body {
+  background-color: black;
+  color: bisque;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation bar container */
+nav {
+  background-color: #111;
+  /* dark background */
+  color: white;
+  display: flex;
+  /* use flexbox for layout */
+  justify-content: space-between;
+  /* space between logo, links, icons */
+  align-items: center;
+  /* vertically center everything */
+  padding: 10px 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Logo text */
+.logo {
+  font-size: 22px;
+
+}
+
+/* Center menu links */
+.menu {
+  display: flex;
+  gap: 30px;
+  /* space between links */
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.menu a:hover {
+  color: orange;
+  /* hover color */
+}
+
+
+/* MAIN CONTANT*/
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(90vh - 6rem);
+}
+
+.contant {
+  max-width: 40rem;
+  margin-left: 10%;
+  z-index: 999;
+}
+
+.contant h {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin: 2rem 0;
+  line-height: 1;
+}
+
+.description {
+  font-size: 1.2rem;
+  letter-spacing: 0.05em;
+  max-width: 35rem;
+  color: gray;
+
+}
+
+
+.above_the_fold_ .svg.cloud2 {
+  top: 120px;
+}
+
+.types {
+  bottom: -10;
+  max-width: 40rem;
+  margin-left: 10%;
+  z-index: 999;
+}
+
+
+.contain {
+  display: grid;
+  grid-template-columns: auto auto;
+
+}
+a:link {
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+.link{
+        font-size: 70px;
+        text-align: center;
+        color: aliceblue;
+    }
+    a{
+      color: aliceblue;
+    }
